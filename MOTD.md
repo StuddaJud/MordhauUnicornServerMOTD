@@ -1,6 +1,6 @@
 ﻿![ ](https://i.ibb.co/VYfxCwMw/rsz-1banner-small.jpg)
 # Welcome to Unicorn Duels server!
-# <a id="Join our Discord!">https://discord.gg/stSjGxdQb9</>
+# <a id="Join our Discord!">https://discord.gg/aDvmNnRyeH</>
 **By joining the server, you agree to follow the rules.**  **Rules can change at anypoint**
 ## Rules:
 1. Do not ffa, revenge ffa, or mass ffa. 
